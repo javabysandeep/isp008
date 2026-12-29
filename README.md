@@ -2,5 +2,5 @@
 
 full stack python batch
 
-complete zero to here
+complete zero to here......
 
