@@ -1,2 +1,6 @@
 # isp008
-full stack python batch 
+
+full stack python batch
+
+complete zero to here
+
