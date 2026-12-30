@@ -4,3 +4,9 @@
 4. Git is lightning fast and has a huge ecosystem of GUIs, hosting services, and command-line tools.
 
 
+1. Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
+2. git is developed by linus
+3. learn git and be better developer
+4. Git is lightning fast and has a huge ecosystem of GUIs, hosting services, and command-line tools.
+
+
