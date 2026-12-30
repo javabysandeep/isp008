@@ -1,0 +1,33 @@
+A standard Full Stack Python Developer syllabus covers end-to-end web development across five core layers—typically taking 5 to 9 months to master.
+
+1. Core & Advanced Python
+
+• Fundamentals. Installation, IDEs (VS Code, PyCharm), variables, data types, operators, and control flow (loops, conditionals).
+• Data Structures. Lists, tuples, sets, dictionaries, string manipulation, and comprehensions.
+• Functions & OOP. User-defined functions, lambda, map/filter, decorators, generators, classes, inheritance, polymorphism, and encapsulation.
+• File & Error Handling. Reading/writing files, exception handling (try-except), modules, packages, and virtual environments (venv).
+
+2. Frontend Web Development
+
+• HTML5 & CSS3. Semantic markup, forms, multimedia, Flexbox, CSS Grid, responsive design, and frameworks like Bootstrap or Tailwind CSS.
+• JavaScript (ES6+). DOM manipulation, events, asynchronous JS (Promises, async/await), Fetch API, and TypeScript basics.
+• Frontend Framework (React). Components, JSX, props, state management (Hooks, Redux), client-side routing, and consuming REST APIs.
+
+3. Databases & Storage
+
+• Relational Databases (SQL). Database design, normalization, CRUD queries, joins, indexing, and transactions using PostgreSQL or MySQL.
+• NoSQL Databases. Document-based storage and basic querying with MongoDB.
+• ORMs. Interacting with databases using Python code via Django ORM or SQLAlchemy.
+
+4. Backend Frameworks & APIs
+
+• Django. MVT (Model-View-Template) architecture, URL routing, admin panel customization, forms, authentication, sessions, and middleware.
+• Flask or FastAPI. Lightweight routing, Jinja2 templating (Flask), and high-performance async APIs with automatic documentation (FastAPI).
+• REST API Development. Django REST Framework (DRF), serializers, viewsets, JWT/Token authentication, CORS, and API testing with Postman.
+
+5. Version Control, Deployment & DevOps
+
+• Git & GitHub. Repositories, branching, merging, pull requests, and collaborative workflows.
+• Testing & Security. Unit testing (pytest or unittest), debugging, and protecting against SQL injection, XSS, and CSRF.
+• Deployment & Cloud. Linux basics, Docker containerization, CI/CD pipelines, Gunicorn/Nginx setup, and cloud hosting (AWS, Render, or Vercel).
+• Modern Additions (AI Integration). Connecting applications to LLM APIs (like OpenAI or Gemini) and building basic RAG or chatbot feature
